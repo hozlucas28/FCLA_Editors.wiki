@@ -5,3 +5,7 @@
 5.- Julio/Agosto GUERRA DEL GOLFO Ghostkiller
 6.- Septiembre/Octubre CAMPAÑA DE ANOMALIAS Lucas
 7.- Octubre/Noviembre WARHAMMER40K Naretick
+
+| Fecha | Nombre | Editor |
+| --- | --- | --- |
+| - | - | - | - |
