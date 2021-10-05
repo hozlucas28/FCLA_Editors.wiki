@@ -8,7 +8,7 @@
 **• Páginas que te pueden ser de utilidad:**
 | Link | Descripción |
 | --- | --- |
-| [Data (FCLA)](https://github.com/hozlucas28/FCLA_Mod/wiki/Data) | Listado con las direcciones de videos, imagenes y texturas que trae el mod FCLA. |
+| [Data (FCLA)](https://github.com/hozlucas28/FCLA_Mod/wiki/Data) | Listado con las direcciones de videos, imagenes y texturas públicas que trae el mod FCLA. |
 | [Sonidos (FCLA)](https://github.com/hozlucas28/FCLA_Mod/wiki/Sonidos) | Listado con los classnames de los sonidos que trae el mod FCLA. |
 | [Funciones (ACE)](https://github.com/acemod/ACE3/tree/master/addons/common/functions) | Listado oficial con las funciones públicas, de uso general, que trae el mod ACE3. |
 | [Funciones (CBA)](http://cbateam.github.io/CBA_A3/docs/index/Functions.html) | Listado oficial con las funciones públicas que trae el mod CBA3. |
