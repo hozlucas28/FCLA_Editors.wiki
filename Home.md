@@ -19,4 +19,4 @@
 | [Convertidor RGBA](http://killzonekid.com/hex-2-arma-gui-colour-converter/) | Convertidor de colores HTML a RGBA. |
 | [Administrador PBO](https://securitronlinux.com/utilities/pbo_manager_v14.7z) | Programa que te permite abrir los archivos comprimidos PBO. |
 | [Códigos de colores](https://htmlcolorcodes.com/es/) | Paleta de colores HTML con sus códigos. |
-| [Cambiar tamaño de imagenes](https://bulkresizephotos.com/es?padding=true&quality=1&type=exact&value=455&secondaryValue=256) | Convertidor online de tamaño para multiples imagenes. |
+| [Convertidor de tamaño](https://bulkresizephotos.com/es?padding=true&quality=1&type=exact&value=455&secondaryValue=256) | Convertidor para cambiar el tamaño de multiples imagenes. |
