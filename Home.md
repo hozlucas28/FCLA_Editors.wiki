@@ -4,7 +4,7 @@
 * Instagram: https://www.instagram.com/clan__fcla/
 * Facebook: https://www.facebook.com/ArmA3FCLA/
 
-> El contenido de esta página esta dirigido a los editores de la comundidad FCLA.
+> El contenido de esta página esta dirigido a los editores de la comunidad FCLA.
 
 **- Composiciones FCLA:** https://steamcommunity.com/sharedfiles/filedetails/?id=2754694307
 
