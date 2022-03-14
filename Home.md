@@ -21,6 +21,7 @@
 | [Convertidor RGBA](http://killzonekid.com/hex-2-arma-gui-colour-converter/) | Convertidor de colores HTML a RGBA. |
 | [Administrador PBO](https://securitronlinux.com/utilities/pbo_manager_v14.7z) | Programa que te permite abrir los archivos comprimidos PBO. |
 | [Códigos de colores](https://htmlcolorcodes.com/es/) | Paleta de colores HTML con sus códigos. |
+| [Creador de diagramas](https://app.diagrams.net) | Esta página nos permite crear diagramas de flujo para organizarnos a la hora de crear la misión. |
 | [Convertidor de tamaño](https://bulkresizephotos.com/es?padding=true&quality=1&type=exact&value=455&secondaryValue=256) | Convertidor para cambiar el tamaño de multiples imagenes. |
 | [Discord - Editores   (ingles)](https://discord.gg/pWaZE7yd) | Canal de Discord conformado por modders, scripters y modeladores de diversas comunidades de habla inglesa. |
 | [Discord - Editores (español)](https://discord.gg/xNXAn4eX) | Canal de Discord conformado por modders, scripters y modeladores de diversas comunidades de habla hispana. |
