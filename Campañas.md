@@ -1,6 +1,6 @@
 | Fecha | Temática | Editor | Estado |
 | --- | --- | --- | --- |
-| Febrero ➩ Marzo | _Guerra Fría_ | [Mario](https://steamcommunity.com/profiles/76561198260536786) | ![](https://progress-bar.dev/0) |
+| Febrero ➩ Marzo | _Guerra Fría_ | [Mario](https://steamcommunity.com/profiles/76561198260536786) | ![](https://progress-bar.dev/68) |
 | Abril ➩ Mayo | _Star Wars_ | [Sagara](https://steamcommunity.com/profiles/76561198173170422) | ![](https://progress-bar.dev/0) |
 | Mayo ➩ Junio | _Guerra Narco_ | [Alekmosk](https://steamcommunity.com/profiles/76561198825814903) | ![](https://progress-bar.dev/0) |
 | Julio ➩ Agosto | _Guerra Moderna_ | [Ghostkiller](https://steamcommunity.com/profiles/76561198304995327) | ![](https://progress-bar.dev/0) |
